@@ -7,7 +7,13 @@
         "type": "git",
         "url": "https://github.com/usablica/intro.js"
     },
+    "scripts": {
+        "test": "jest"
+    },
     "devDependencies": {
+        "jest": "^30.4.2",
+        "jest-environment-jsdom": "^30.4.1",
+        "jsdom": "^29.1.1",
         "node-minify": "*"
     },
     "engine": [
